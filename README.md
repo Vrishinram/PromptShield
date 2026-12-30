@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:0F2922,100:00D4AA&height=210&section=header&text=PromptShield&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Defensive%20AI%20Security%20Middleware%20%26%20Prompt%20Injection%20Console&descAlignY=58&descSize=16" width="100%" alt="PromptShield Banner"/>
+<img src="docs/banner.svg" width="100%" alt="PromptShield Banner"/>
 
 <p>
   <strong>Multi-layered FastAPI middleware and SecOps console protecting LLMs from prompt injections, jailbreaks, system prompt leaks, and obfuscated payloads — in under 1 ms.</strong>
@@ -215,6 +215,6 @@ Distributed under the **MIT License**. Free for open-source and enterprise usage
   <a href="https://portfolio-vrishinrams-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:0F2922,100:00D4AA&height=90&section=footer" width="100%" alt="Footer Wave"/>
+<img src="docs/footer.svg" width="100%" alt="Footer Wave"/>
 
 </div>
